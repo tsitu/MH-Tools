@@ -1,15 +1,15 @@
 "Location","Phase","Cheese","Charm","Attraction Rate","Mouse","Sample Size"
-"Windmill","-","Cheddar","-","20.92%","Field",1152
-"Windmill","-","Cheddar","-","19.01%","Scruffy",1152
-"Windmill","-","Cheddar","-","17.01%","White",1152
-"Windmill","-","Cheddar","-","14.84%","Brown",1152
-"Windmill","-","Cheddar","-","14.84%","Grey",1152
-"Windmill","-","Cheddar","-","9.55%","Dwarf",1152
-"Windmill","-","Cheddar","-","3.82%","Spud",1152
-"Windmill","-","White Cheddar","-","37.45%","Field",4590
-"Windmill","-","White Cheddar","-","34.86%","Scruffy",4590
-"Windmill","-","White Cheddar","-","18.98%","Dwarf",4590
-"Windmill","-","White Cheddar","-","8.71%","Spud",4590
+"Windmill","-","Cheddar","-","20.74%","Field",1162
+"Windmill","-","Cheddar","-","18.93%","Scruffy",1162
+"Windmill","-","Cheddar","-","17.13%","White",1162
+"Windmill","-","Cheddar","-","15.06%","Brown",1162
+"Windmill","-","Cheddar","-","14.80%","Grey",1162
+"Windmill","-","Cheddar","-","9.55%","Dwarf",1162
+"Windmill","-","Cheddar","-","3.79%","Spud",1162
+"Windmill","-","White Cheddar","-","37.43%","Field",4608
+"Windmill","-","White Cheddar","-","34.90%","Scruffy",4608
+"Windmill","-","White Cheddar","-","18.95%","Dwarf",4608
+"Windmill","-","White Cheddar","-","8.72%","Spud",4608
 "Windmill","-","Marble","-","12.75%","Dwarf",918
 "Windmill","-","Marble","-","12.42%","Pugilist",918
 "Windmill","-","Marble","-","11.55%","Longtail",918
@@ -22,36 +22,36 @@
 "Windmill","-","Marble","-","3.70%","Diamond",918
 "Windmill","-","Marble","-","3.59%","Gold",918
 "Windmill","-","Marble","-","1.42%","Mole",918
-"Windmill","-","Swiss","-","26.19%","Dwarf",3039
-"Windmill","-","Swiss","-","23.79%","Longtail",3039
-"Windmill","-","Swiss","-","10.63%","Pugilist",3039
-"Windmill","-","Swiss","-","10.43%","Spud",3039
-"Windmill","-","Swiss","-","10.37%","Scruffy",3039
-"Windmill","-","Swiss","-","7.07%","Gold",3039
-"Windmill","-","Swiss","-","6.25%","Diamond",3039
-"Windmill","-","Swiss","-","5.26%","Mole",3039
-"Windmill","-","Brie","-","19.23%","Pugilist",5690
-"Windmill","-","Brie","-","18.10%","Longtail",5690
-"Windmill","-","Brie","-","16.29%","Flying",5690
-"Windmill","-","Brie","-","15.17%","Speedy",5690
-"Windmill","-","Brie","-","9.88%","Spud",5690
-"Windmill","-","Brie","-","8.56%","Gold",5690
-"Windmill","-","Brie","-","7.84%","Diamond",5690
-"Windmill","-","Brie","-","4.94%","Mole",5690
-"Windmill","-","Gouda","-","25.27%","Dwarf",6655
-"Windmill","-","Gouda","-","24.78%","Longtail",6655
-"Windmill","-","Gouda","-","10.20%","Pugilist",6655
-"Windmill","-","Gouda","-","10.14%","Scruffy",6655
-"Windmill","-","Gouda","-","9.18%","Spud",6655
-"Windmill","-","Gouda","-","7.20%","Diamond",6655
-"Windmill","-","Gouda","-","6.87%","Gold",6655
-"Windmill","-","Gouda","-","6.36%","Mole",6655
-"Windmill","-","SB+","-","19.97%","Flying",6564
-"Windmill","-","SB+","-","17.31%","Silvertail",6564
-"Windmill","-","SB+","-","15.63%","Farmhand",6564
-"Windmill","-","SB+","-","11.70%","Tiny",6564
-"Windmill","-","SB+","-","10.79%","Diamond",6564
-"Windmill","-","SB+","-","10.45%","Gold",6564
-"Windmill","-","SB+","-","7.68%","Spud",6564
-"Windmill","-","SB+","-","6.47%","Mole",6564
-"Windmill","-","Grilled","-","100.00%","Captain Croissant",4697
+"Windmill","-","Swiss","-","26.17%","Dwarf",3049
+"Windmill","-","Swiss","-","23.84%","Longtail",3049
+"Windmill","-","Swiss","-","10.66%","Pugilist",3049
+"Windmill","-","Swiss","-","10.43%","Spud",3049
+"Windmill","-","Swiss","-","10.33%","Scruffy",3049
+"Windmill","-","Swiss","-","7.05%","Gold",3049
+"Windmill","-","Swiss","-","6.26%","Diamond",3049
+"Windmill","-","Swiss","-","5.25%","Mole",3049
+"Windmill","-","Brie","-","19.21%","Pugilist",5705
+"Windmill","-","Brie","-","18.14%","Longtail",5705
+"Windmill","-","Brie","-","16.32%","Flying",5705
+"Windmill","-","Brie","-","15.14%","Speedy",5705
+"Windmill","-","Brie","-","9.85%","Spud",5705
+"Windmill","-","Brie","-","8.55%","Gold",5705
+"Windmill","-","Brie","-","7.84%","Diamond",5705
+"Windmill","-","Brie","-","4.94%","Mole",5705
+"Windmill","-","Gouda","-","25.27%","Dwarf",6679
+"Windmill","-","Gouda","-","24.82%","Longtail",6679
+"Windmill","-","Gouda","-","10.18%","Pugilist",6679
+"Windmill","-","Gouda","-","10.12%","Scruffy",6679
+"Windmill","-","Gouda","-","9.15%","Spud",6679
+"Windmill","-","Gouda","-","7.20%","Diamond",6679
+"Windmill","-","Gouda","-","6.90%","Gold",6679
+"Windmill","-","Gouda","-","6.35%","Mole",6679
+"Windmill","-","SB+","-","20.01%","Flying",6608
+"Windmill","-","SB+","-","17.33%","Silvertail",6608
+"Windmill","-","SB+","-","15.60%","Farmhand",6608
+"Windmill","-","SB+","-","11.65%","Tiny",6608
+"Windmill","-","SB+","-","10.74%","Diamond",6608
+"Windmill","-","SB+","-","10.47%","Gold",6608
+"Windmill","-","SB+","-","7.70%","Spud",6608
+"Windmill","-","SB+","-","6.49%","Mole",6608
+"Windmill","-","Grilled","-","100.00%","Captain Croissant",4718
