@@ -17,6 +17,7 @@
     "pop:cursed": "node data/pop cursed-city > data/pop-csv/cursed-city.csv",
     "pop:digby": "node data/pop town-of-digby > data/pop-csv/town-of-digby.csv",
     "pop:dd": "node data/pop draconic-depths > data/pop-csv/draconic-depths.csv",
+    "pop:dojo": "node data/pop dojo > data/pop-csv/dojo.csv",
     "pop:epilogue": "node data/pop epilogue-falls > data/pop-csv/epilogue-falls.csv",
     "pop:forbidden": "node data/pop forbidden-grove > data/pop-csv/forbidden-grove.csv",
     "pop:farm": "node data/pop foreword-farm > data/pop-csv/foreword-farm.csv",
