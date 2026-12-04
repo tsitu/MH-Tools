@@ -1,117 +1,117 @@
 "Location","Phase","Cheese","Charm","Attraction Rate","Mouse","Sample Size"
-"Fungal Cavern","Gemology Base","SB+","-","15.89%","Funglore",730
-"Fungal Cavern","Gemology Base","SB+","-","14.25%","Mush",730
-"Fungal Cavern","Gemology Base","SB+","-","12.47%","Lumahead",730
-"Fungal Cavern","Gemology Base","SB+","-","10.55%","Floating Spore",730
-"Fungal Cavern","Gemology Base","SB+","-","10.41%","Quillback",730
-"Fungal Cavern","Gemology Base","SB+","-","9.04%","Bitter Root",730
-"Fungal Cavern","Gemology Base","SB+","-","9.04%","Nightshade Masquerade",730
-"Fungal Cavern","Gemology Base","SB+","-","7.81%","Mushroom Sprite",730
-"Fungal Cavern","Gemology Base","SB+","-","6.58%","Spiked Burrower",730
-"Fungal Cavern","Gemology Base","SB+","-","1.64%","Sporeticus",730
-"Fungal Cavern","Gemology Base","SB+","-","1.23%","Mouldy Mole",730
-"Fungal Cavern","Gemology Base","SB+","-","1.10%","Spore Muncher",730
-"Fungal Cavern","Gemology Base","Gouda","-","15.32%","Funglore",5599
-"Fungal Cavern","Gemology Base","Gouda","-","14.20%","Mush",5599
-"Fungal Cavern","Gemology Base","Gouda","-","14.02%","Floating Spore",5599
-"Fungal Cavern","Gemology Base","Gouda","-","13.90%","Lumahead",5599
-"Fungal Cavern","Gemology Base","Gouda","-","11.25%","Quillback",5599
-"Fungal Cavern","Gemology Base","Gouda","-","9.98%","Mushroom Sprite",5599
-"Fungal Cavern","Gemology Base","Gouda","-","8.11%","Bitter Root",5599
-"Fungal Cavern","Gemology Base","Gouda","-","7.30%","Spiked Burrower",5599
-"Fungal Cavern","Gemology Base","Gouda","-","2.27%","Sporeticus",5599
-"Fungal Cavern","Gemology Base","Gouda","-","1.93%","Spore Muncher",5599
-"Fungal Cavern","Gemology Base","Gouda","-","1.71%","Mouldy Mole",5599
-"Fungal Cavern","Gemology Base","Brie","-","14.79%","Mush",311
-"Fungal Cavern","Gemology Base","Brie","-","13.18%","Quillback",311
-"Fungal Cavern","Gemology Base","Brie","-","12.54%","Lumahead",311
-"Fungal Cavern","Gemology Base","Brie","-","11.25%","Funglore",311
-"Fungal Cavern","Gemology Base","Brie","-","10.61%","Floating Spore",311
-"Fungal Cavern","Gemology Base","Brie","-","10.61%","Bitter Root",311
-"Fungal Cavern","Gemology Base","Brie","-","7.72%","Mushroom Sprite",311
-"Fungal Cavern","Gemology Base","Brie","-","7.07%","Spiked Burrower",311
-"Fungal Cavern","Gemology Base","Brie","-","4.18%","Mouldy Mole",311
-"Fungal Cavern","Gemology Base","Brie","-","4.18%","Sporeticus",311
-"Fungal Cavern","Gemology Base","Brie","-","3.86%","Spore Muncher",311
-"Fungal Cavern","Not Gemology","SB+","-","14.50%","Funglore",31831
-"Fungal Cavern","Not Gemology","SB+","-","14.03%","Lumahead",31831
-"Fungal Cavern","Not Gemology","SB+","-","12.01%","Mush",31831
-"Fungal Cavern","Not Gemology","SB+","-","11.96%","Floating Spore",31831
-"Fungal Cavern","Not Gemology","SB+","-","11.86%","Quillback",31831
-"Fungal Cavern","Not Gemology","SB+","-","9.04%","Mushroom Sprite",31831
-"Fungal Cavern","Not Gemology","SB+","-","7.95%","Bitter Root",31831
-"Fungal Cavern","Not Gemology","SB+","-","7.94%","Nightshade Masquerade",31831
-"Fungal Cavern","Not Gemology","SB+","-","6.84%","Spiked Burrower",31831
-"Fungal Cavern","Not Gemology","SB+","-","1.89%","Sporeticus",31831
-"Fungal Cavern","Not Gemology","SB+","-","1.03%","Mouldy Mole",31831
-"Fungal Cavern","Not Gemology","SB+","-","0.95%","Spore Muncher",31831
-"Fungal Cavern","Not Gemology","Gouda","-","14.81%","Mush",116515
-"Fungal Cavern","Not Gemology","Gouda","-","14.78%","Funglore",116515
-"Fungal Cavern","Not Gemology","Gouda","-","13.85%","Floating Spore",116515
-"Fungal Cavern","Not Gemology","Gouda","-","13.77%","Lumahead",116515
-"Fungal Cavern","Not Gemology","Gouda","-","11.96%","Quillback",116515
-"Fungal Cavern","Not Gemology","Gouda","-","10.06%","Mushroom Sprite",116515
-"Fungal Cavern","Not Gemology","Gouda","-","8.06%","Bitter Root",116515
-"Fungal Cavern","Not Gemology","Gouda","-","6.83%","Spiked Burrower",116515
-"Fungal Cavern","Not Gemology","Gouda","-","2.00%","Sporeticus",116515
-"Fungal Cavern","Not Gemology","Gouda","-","1.95%","Mouldy Mole",116515
-"Fungal Cavern","Not Gemology","Gouda","-","1.93%","Spore Muncher",116515
-"Fungal Cavern","Not Gemology","Brie","-","14.35%","Mush",13813
-"Fungal Cavern","Not Gemology","Brie","-","12.55%","Quillback",13813
-"Fungal Cavern","Not Gemology","Brie","-","12.33%","Lumahead",13813
-"Fungal Cavern","Not Gemology","Brie","-","10.17%","Floating Spore",13813
-"Fungal Cavern","Not Gemology","Brie","-","10.01%","Funglore",13813
-"Fungal Cavern","Not Gemology","Brie","-","8.60%","Mushroom Sprite",13813
-"Fungal Cavern","Not Gemology","Brie","-","8.46%","Bitter Root",13813
-"Fungal Cavern","Not Gemology","Brie","-","7.17%","Spiked Burrower",13813
-"Fungal Cavern","Not Gemology","Brie","-","6.01%","Sporeticus",13813
-"Fungal Cavern","Not Gemology","Brie","-","5.46%","Mouldy Mole",13813
-"Fungal Cavern","Not Gemology","Brie","-","4.89%","Spore Muncher",13813
-"Fungal Cavern","Gemology Base","Glowing Gruyere","-","24.63%","Dirt Thing",6408
-"Fungal Cavern","Gemology Base","Glowing Gruyere","-","24.47%","Crystalline Slasher",6408
-"Fungal Cavern","Gemology Base","Glowing Gruyere","-","15.43%","Crag Elder",6408
-"Fungal Cavern","Gemology Base","Glowing Gruyere","-","10.99%","Stone Maiden",6408
-"Fungal Cavern","Gemology Base","Glowing Gruyere","-","9.93%","Splintered Stone Sentry",6408
-"Fungal Cavern","Gemology Base","Glowing Gruyere","-","9.80%","Shattered Obsidian",6408
-"Fungal Cavern","Gemology Base","Glowing Gruyere","-","4.76%","Gemstone Worshipper",6408
-"Fungal Cavern","Not Gemology","Glowing Gruyere","-","19.94%","Crag Elder",89808
-"Fungal Cavern","Not Gemology","Glowing Gruyere","-","19.73%","Stone Maiden",89808
-"Fungal Cavern","Not Gemology","Glowing Gruyere","-","17.89%","Dirt Thing",89808
-"Fungal Cavern","Not Gemology","Glowing Gruyere","-","17.70%","Crystalline Slasher",89808
-"Fungal Cavern","Not Gemology","Glowing Gruyere","-","12.90%","Cavern Crumbler",89808
-"Fungal Cavern","Not Gemology","Glowing Gruyere","-","5.94%","Shattered Obsidian",89808
-"Fungal Cavern","Not Gemology","Glowing Gruyere","-","3.97%","Splintered Stone Sentry",89808
-"Fungal Cavern","Not Gemology","Glowing Gruyere","-","1.94%","Gemstone Worshipper",89808
-"Fungal Cavern","Gemology Base","Mineral","-","32.41%","Crystal Controller",4705
-"Fungal Cavern","Gemology Base","Mineral","-","30.58%","Crystalback",4705
-"Fungal Cavern","Gemology Base","Mineral","-","21.28%","Stalagmite",4705
-"Fungal Cavern","Gemology Base","Mineral","-","9.33%","Crystal Cave Worm",4705
-"Fungal Cavern","Gemology Base","Mineral","-","2.27%","Crystal Lurker",4705
-"Fungal Cavern","Gemology Base","Mineral","-","2.06%","Crystal Observer",4705
-"Fungal Cavern","Gemology Base","Mineral","-","2.06%","Crystal Queen",4705
-"Fungal Cavern","Not Gemology","Mineral","-","27.77%","Gemorpher",49656
-"Fungal Cavern","Not Gemology","Mineral","-","24.85%","Crystal Controller",49656
-"Fungal Cavern","Not Gemology","Mineral","-","23.57%","Crystalback",49656
-"Fungal Cavern","Not Gemology","Mineral","-","14.76%","Stalagmite",49656
-"Fungal Cavern","Not Gemology","Mineral","-","6.13%","Crystal Cave Worm",49656
-"Fungal Cavern","Not Gemology","Mineral","-","1.00%","Crystal Queen",49656
-"Fungal Cavern","Not Gemology","Mineral","-","0.99%","Crystal Observer",49656
-"Fungal Cavern","Not Gemology","Mineral","-","0.94%","Crystal Lurker",49656
-"Fungal Cavern","Gemology Base","Gemstone","-","33.40%","Crystal Golem",4733
-"Fungal Cavern","Gemology Base","Gemstone","-","28.12%","Crystal Queen",4733
-"Fungal Cavern","Gemology Base","Gemstone","-","19.40%","Crystal Lurker",4733
-"Fungal Cavern","Gemology Base","Gemstone","-","15.04%","Crystal Observer",4733
-"Fungal Cavern","Gemology Base","Gemstone","-","2.09%","Diamondhide",4733
-"Fungal Cavern","Gemology Base","Gemstone","-","1.94%","Huntereater",4733
-"Fungal Cavern","Not Gemology","Gemstone","-","37.24%","Crystal Queen",41092
-"Fungal Cavern","Not Gemology","Gemstone","-","29.45%","Crystal Lurker",41092
-"Fungal Cavern","Not Gemology","Gemstone","-","24.60%","Crystal Observer",41092
-"Fungal Cavern","Not Gemology","Gemstone","-","6.80%","Crystal Golem",41092
-"Fungal Cavern","Not Gemology","Gemstone","-","0.98%","Diamondhide",41092
-"Fungal Cavern","Not Gemology","Gemstone","-","0.94%","Huntereater",41092
-"Fungal Cavern","Gemology Base","Diamond","-","67.65%","Crystal Behemoth",714
-"Fungal Cavern","Gemology Base","Diamond","-","22.83%","Huntereater",714
-"Fungal Cavern","Gemology Base","Diamond","-","9.52%","Diamondhide",714
-"Fungal Cavern","Not Gemology","Diamond","-","67.39%","Crystal Behemoth",28226
-"Fungal Cavern","Not Gemology","Diamond","-","24.63%","Huntereater",28226
-"Fungal Cavern","Not Gemology","Diamond","-","7.98%","Diamondhide",28226
+"Fungal Cavern","Gemology Base","SB+","-","15.76%","Funglore",736
+"Fungal Cavern","Gemology Base","SB+","-","14.13%","Mush",736
+"Fungal Cavern","Gemology Base","SB+","-","12.36%","Lumahead",736
+"Fungal Cavern","Gemology Base","SB+","-","10.60%","Floating Spore",736
+"Fungal Cavern","Gemology Base","SB+","-","10.46%","Quillback",736
+"Fungal Cavern","Gemology Base","SB+","-","9.10%","Nightshade Masquerade",736
+"Fungal Cavern","Gemology Base","SB+","-","8.97%","Bitter Root",736
+"Fungal Cavern","Gemology Base","SB+","-","7.88%","Mushroom Sprite",736
+"Fungal Cavern","Gemology Base","SB+","-","6.79%","Spiked Burrower",736
+"Fungal Cavern","Gemology Base","SB+","-","1.63%","Sporeticus",736
+"Fungal Cavern","Gemology Base","SB+","-","1.22%","Mouldy Mole",736
+"Fungal Cavern","Gemology Base","SB+","-","1.09%","Spore Muncher",736
+"Fungal Cavern","Gemology Base","Gouda","-","15.35%","Funglore",5603
+"Fungal Cavern","Gemology Base","Gouda","-","14.19%","Mush",5603
+"Fungal Cavern","Gemology Base","Gouda","-","14.01%","Floating Spore",5603
+"Fungal Cavern","Gemology Base","Gouda","-","13.92%","Lumahead",5603
+"Fungal Cavern","Gemology Base","Gouda","-","11.24%","Quillback",5603
+"Fungal Cavern","Gemology Base","Gouda","-","9.98%","Mushroom Sprite",5603
+"Fungal Cavern","Gemology Base","Gouda","-","8.10%","Bitter Root",5603
+"Fungal Cavern","Gemology Base","Gouda","-","7.30%","Spiked Burrower",5603
+"Fungal Cavern","Gemology Base","Gouda","-","2.27%","Sporeticus",5603
+"Fungal Cavern","Gemology Base","Gouda","-","1.93%","Spore Muncher",5603
+"Fungal Cavern","Gemology Base","Gouda","-","1.71%","Mouldy Mole",5603
+"Fungal Cavern","Gemology Base","Brie","-","14.73%","Mush",319
+"Fungal Cavern","Gemology Base","Brie","-","13.17%","Quillback",319
+"Fungal Cavern","Gemology Base","Brie","-","12.54%","Lumahead",319
+"Fungal Cavern","Gemology Base","Brie","-","11.29%","Funglore",319
+"Fungal Cavern","Gemology Base","Brie","-","10.66%","Bitter Root",319
+"Fungal Cavern","Gemology Base","Brie","-","10.34%","Floating Spore",319
+"Fungal Cavern","Gemology Base","Brie","-","8.46%","Mushroom Sprite",319
+"Fungal Cavern","Gemology Base","Brie","-","6.90%","Spiked Burrower",319
+"Fungal Cavern","Gemology Base","Brie","-","4.08%","Mouldy Mole",319
+"Fungal Cavern","Gemology Base","Brie","-","4.08%","Sporeticus",319
+"Fungal Cavern","Gemology Base","Brie","-","3.76%","Spore Muncher",319
+"Fungal Cavern","Not Gemology","SB+","-","14.50%","Funglore",31838
+"Fungal Cavern","Not Gemology","SB+","-","14.03%","Lumahead",31838
+"Fungal Cavern","Not Gemology","SB+","-","12.00%","Mush",31838
+"Fungal Cavern","Not Gemology","SB+","-","11.96%","Floating Spore",31838
+"Fungal Cavern","Not Gemology","SB+","-","11.86%","Quillback",31838
+"Fungal Cavern","Not Gemology","SB+","-","9.04%","Mushroom Sprite",31838
+"Fungal Cavern","Not Gemology","SB+","-","7.95%","Bitter Root",31838
+"Fungal Cavern","Not Gemology","SB+","-","7.94%","Nightshade Masquerade",31838
+"Fungal Cavern","Not Gemology","SB+","-","6.85%","Spiked Burrower",31838
+"Fungal Cavern","Not Gemology","SB+","-","1.89%","Sporeticus",31838
+"Fungal Cavern","Not Gemology","SB+","-","1.03%","Mouldy Mole",31838
+"Fungal Cavern","Not Gemology","SB+","-","0.95%","Spore Muncher",31838
+"Fungal Cavern","Not Gemology","Gouda","-","14.81%","Mush",116641
+"Fungal Cavern","Not Gemology","Gouda","-","14.78%","Funglore",116641
+"Fungal Cavern","Not Gemology","Gouda","-","13.85%","Floating Spore",116641
+"Fungal Cavern","Not Gemology","Gouda","-","13.77%","Lumahead",116641
+"Fungal Cavern","Not Gemology","Gouda","-","11.97%","Quillback",116641
+"Fungal Cavern","Not Gemology","Gouda","-","10.06%","Mushroom Sprite",116641
+"Fungal Cavern","Not Gemology","Gouda","-","8.07%","Bitter Root",116641
+"Fungal Cavern","Not Gemology","Gouda","-","6.82%","Spiked Burrower",116641
+"Fungal Cavern","Not Gemology","Gouda","-","2.00%","Sporeticus",116641
+"Fungal Cavern","Not Gemology","Gouda","-","1.95%","Mouldy Mole",116641
+"Fungal Cavern","Not Gemology","Gouda","-","1.93%","Spore Muncher",116641
+"Fungal Cavern","Not Gemology","Brie","-","14.33%","Mush",15825
+"Fungal Cavern","Not Gemology","Brie","-","12.64%","Quillback",15825
+"Fungal Cavern","Not Gemology","Brie","-","12.37%","Lumahead",15825
+"Fungal Cavern","Not Gemology","Brie","-","10.21%","Funglore",15825
+"Fungal Cavern","Not Gemology","Brie","-","10.14%","Floating Spore",15825
+"Fungal Cavern","Not Gemology","Brie","-","8.64%","Mushroom Sprite",15825
+"Fungal Cavern","Not Gemology","Brie","-","8.24%","Bitter Root",15825
+"Fungal Cavern","Not Gemology","Brie","-","7.13%","Spiked Burrower",15825
+"Fungal Cavern","Not Gemology","Brie","-","6.00%","Sporeticus",15825
+"Fungal Cavern","Not Gemology","Brie","-","5.40%","Mouldy Mole",15825
+"Fungal Cavern","Not Gemology","Brie","-","4.90%","Spore Muncher",15825
+"Fungal Cavern","Gemology Base","Glowing Gruyere","-","24.62%","Dirt Thing",6453
+"Fungal Cavern","Gemology Base","Glowing Gruyere","-","24.48%","Crystalline Slasher",6453
+"Fungal Cavern","Gemology Base","Glowing Gruyere","-","15.43%","Crag Elder",6453
+"Fungal Cavern","Gemology Base","Glowing Gruyere","-","11.00%","Stone Maiden",6453
+"Fungal Cavern","Gemology Base","Glowing Gruyere","-","9.89%","Splintered Stone Sentry",6453
+"Fungal Cavern","Gemology Base","Glowing Gruyere","-","9.82%","Shattered Obsidian",6453
+"Fungal Cavern","Gemology Base","Glowing Gruyere","-","4.74%","Gemstone Worshipper",6453
+"Fungal Cavern","Not Gemology","Glowing Gruyere","-","19.94%","Crag Elder",90695
+"Fungal Cavern","Not Gemology","Glowing Gruyere","-","19.73%","Stone Maiden",90695
+"Fungal Cavern","Not Gemology","Glowing Gruyere","-","17.88%","Dirt Thing",90695
+"Fungal Cavern","Not Gemology","Glowing Gruyere","-","17.70%","Crystalline Slasher",90695
+"Fungal Cavern","Not Gemology","Glowing Gruyere","-","12.92%","Cavern Crumbler",90695
+"Fungal Cavern","Not Gemology","Glowing Gruyere","-","5.94%","Shattered Obsidian",90695
+"Fungal Cavern","Not Gemology","Glowing Gruyere","-","3.96%","Splintered Stone Sentry",90695
+"Fungal Cavern","Not Gemology","Glowing Gruyere","-","1.93%","Gemstone Worshipper",90695
+"Fungal Cavern","Gemology Base","Mineral","-","32.39%","Crystal Controller",4712
+"Fungal Cavern","Gemology Base","Mineral","-","30.56%","Crystalback",4712
+"Fungal Cavern","Gemology Base","Mineral","-","21.29%","Stalagmite",4712
+"Fungal Cavern","Gemology Base","Mineral","-","9.34%","Crystal Cave Worm",4712
+"Fungal Cavern","Gemology Base","Mineral","-","2.27%","Crystal Lurker",4712
+"Fungal Cavern","Gemology Base","Mineral","-","2.08%","Crystal Observer",4712
+"Fungal Cavern","Gemology Base","Mineral","-","2.08%","Crystal Queen",4712
+"Fungal Cavern","Not Gemology","Mineral","-","27.80%","Gemorpher",50092
+"Fungal Cavern","Not Gemology","Mineral","-","24.85%","Crystal Controller",50092
+"Fungal Cavern","Not Gemology","Mineral","-","23.55%","Crystalback",50092
+"Fungal Cavern","Not Gemology","Mineral","-","14.75%","Stalagmite",50092
+"Fungal Cavern","Not Gemology","Mineral","-","6.11%","Crystal Cave Worm",50092
+"Fungal Cavern","Not Gemology","Mineral","-","1.00%","Crystal Queen",50092
+"Fungal Cavern","Not Gemology","Mineral","-","0.98%","Crystal Observer",50092
+"Fungal Cavern","Not Gemology","Mineral","-","0.95%","Crystal Lurker",50092
+"Fungal Cavern","Gemology Base","Gemstone","-","33.40%","Crystal Golem",4745
+"Fungal Cavern","Gemology Base","Gemstone","-","28.13%","Crystal Queen",4745
+"Fungal Cavern","Gemology Base","Gemstone","-","19.41%","Crystal Lurker",4745
+"Fungal Cavern","Gemology Base","Gemstone","-","15.01%","Crystal Observer",4745
+"Fungal Cavern","Gemology Base","Gemstone","-","2.09%","Diamondhide",4745
+"Fungal Cavern","Gemology Base","Gemstone","-","1.96%","Huntereater",4745
+"Fungal Cavern","Not Gemology","Gemstone","-","37.21%","Crystal Queen",41291
+"Fungal Cavern","Not Gemology","Gemstone","-","29.45%","Crystal Lurker",41291
+"Fungal Cavern","Not Gemology","Gemstone","-","24.62%","Crystal Observer",41291
+"Fungal Cavern","Not Gemology","Gemstone","-","6.81%","Crystal Golem",41291
+"Fungal Cavern","Not Gemology","Gemstone","-","0.98%","Diamondhide",41291
+"Fungal Cavern","Not Gemology","Gemstone","-","0.94%","Huntereater",41291
+"Fungal Cavern","Gemology Base","Diamond","-","67.73%","Crystal Behemoth",719
+"Fungal Cavern","Gemology Base","Diamond","-","22.81%","Huntereater",719
+"Fungal Cavern","Gemology Base","Diamond","-","9.46%","Diamondhide",719
+"Fungal Cavern","Not Gemology","Diamond","-","67.42%","Crystal Behemoth",28525
+"Fungal Cavern","Not Gemology","Diamond","-","24.60%","Huntereater",28525
+"Fungal Cavern","Not Gemology","Diamond","-","7.98%","Diamondhide",28525

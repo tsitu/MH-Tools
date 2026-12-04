@@ -1,13 +1,13 @@
 "Location","Phase","Cheese","Charm","Attraction Rate","Mouse","Sample Size"
-"Zokor","Fealty 15+","Glowing Gruyere","-","36.64%","Masked Pikeman",2754
-"Zokor","Fealty 15+","Glowing Gruyere","-","33.12%","Drudge",2754
-"Zokor","Fealty 15+","Glowing Gruyere","-","21.17%","Reanimated Carver",2754
-"Zokor","Fealty 15+","Glowing Gruyere","-","9.08%","Battle Cleric",2754
-"Zokor","Fealty 15+","SB+/Gouda/Brie","-","30.55%","Masked Pikeman",2769
-"Zokor","Fealty 15+","SB+/Gouda/Brie","-","27.16%","Drudge",2769
-"Zokor","Fealty 15+","SB+/Gouda/Brie","-","20.44%","Shadow Stalker",2769
-"Zokor","Fealty 15+","SB+/Gouda/Brie","-","15.31%","Reanimated Carver",2769
-"Zokor","Fealty 15+","SB+/Gouda/Brie","-","6.54%","Battle Cleric",2769
+"Zokor","Fealty 15+","Glowing Gruyere","-","36.62%","Masked Pikeman",2769
+"Zokor","Fealty 15+","Glowing Gruyere","-","33.04%","Drudge",2769
+"Zokor","Fealty 15+","Glowing Gruyere","-","21.20%","Reanimated Carver",2769
+"Zokor","Fealty 15+","Glowing Gruyere","-","9.14%","Battle Cleric",2769
+"Zokor","Fealty 15+","SB+/Gouda/Brie","-","30.52%","Masked Pikeman",2775
+"Zokor","Fealty 15+","SB+/Gouda/Brie","-","27.21%","Drudge",2775
+"Zokor","Fealty 15+","SB+/Gouda/Brie","-","20.47%","Shadow Stalker",2775
+"Zokor","Fealty 15+","SB+/Gouda/Brie","-","15.28%","Reanimated Carver",2775
+"Zokor","Fealty 15+","SB+/Gouda/Brie","-","6.52%","Battle Cleric",2775
 "Zokor","Fealty 50+","Glowing Gruyere","-","34.44%","Battle Cleric",4442
 "Zokor","Fealty 50+","Glowing Gruyere","-","30.21%","Sir Fleekio",4442
 "Zokor","Fealty 50+","Glowing Gruyere","-","16.66%","Reanimated Carver",4442
@@ -23,111 +23,111 @@
 "Zokor","Fealty 50+","SB+/Gouda/Brie","-","5.49%","Solemn Soldier",2916
 "Zokor","Fealty 50+","SB+/Gouda/Brie","-","0.69%","Drudge",2916
 "Zokor","Fealty 50+","SB+/Gouda/Brie","-","0.69%","Masked Pikeman",2916
-"Zokor","Fealty 80+","Glowing Gruyere","-","32.13%","Battle Cleric",130345
-"Zokor","Fealty 80+","Glowing Gruyere","-","28.99%","Sir Fleekio",130345
-"Zokor","Fealty 80+","Glowing Gruyere","-","12.63%","Reanimated Carver",130345
-"Zokor","Fealty 80+","Glowing Gruyere","-","8.75%","Mind Tearer",130345
-"Zokor","Fealty 80+","Glowing Gruyere","-","7.78%","Dark Templar",130345
-"Zokor","Fealty 80+","Glowing Gruyere","-","5.80%","Solemn Soldier",130345
-"Zokor","Fealty 80+","Glowing Gruyere","-","1.96%","Paladin Weapon Master",130345
-"Zokor","Fealty 80+","Glowing Gruyere","-","0.98%","Drudge",130345
-"Zokor","Fealty 80+","Glowing Gruyere","-","0.96%","Masked Pikeman",130345
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","26.21%","Battle Cleric",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","24.13%","Sir Fleekio",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","19.68%","Shadow Stalker",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","9.44%","Reanimated Carver",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","7.22%","Mind Tearer",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","5.92%","Dark Templar",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","4.82%","Solemn Soldier",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","0.91%","Paladin Weapon Master",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","0.89%","Drudge",13831
-"Zokor","Fealty 80+","SB+/Gouda/Brie","-","0.78%","Masked Pikeman",13831
-"Zokor","Scholar 15+","Glowing Gruyere","-","36.01%","Sanguinarian",2219
-"Zokor","Scholar 15+","Glowing Gruyere","-","34.84%","Summoning Scholar",2219
-"Zokor","Scholar 15+","Glowing Gruyere","-","20.05%","Reanimated Carver",2219
-"Zokor","Scholar 15+","Glowing Gruyere","-","9.10%","Ethereal Guardian",2219
-"Zokor","Scholar 15+","SB+/Gouda/Brie","-","27.78%","Sanguinarian",2624
-"Zokor","Scholar 15+","SB+/Gouda/Brie","-","27.55%","Summoning Scholar",2624
-"Zokor","Scholar 15+","SB+/Gouda/Brie","-","20.08%","Shadow Stalker",2624
-"Zokor","Scholar 15+","SB+/Gouda/Brie","-","17.61%","Reanimated Carver",2624
-"Zokor","Scholar 15+","SB+/Gouda/Brie","-","6.97%","Ethereal Guardian",2624
-"Zokor","Scholar 50+","Glowing Gruyere","-","33.93%","Ethereal Guardian",3943
-"Zokor","Scholar 50+","Glowing Gruyere","-","31.17%","Ancient Scribe",3943
-"Zokor","Scholar 50+","Glowing Gruyere","-","17.09%","Reanimated Carver",3943
-"Zokor","Scholar 50+","Glowing Gruyere","-","9.26%","Mystic Herald",3943
-"Zokor","Scholar 50+","Glowing Gruyere","-","6.37%","Mystic Guardian",3943
-"Zokor","Scholar 50+","Glowing Gruyere","-","1.19%","Summoning Scholar",3943
-"Zokor","Scholar 50+","Glowing Gruyere","-","0.99%","Sanguinarian",3943
-"Zokor","Scholar 50+","SB+/Gouda/Brie","-","26.26%","Ethereal Guardian",2540
-"Zokor","Scholar 50+","SB+/Gouda/Brie","-","25.83%","Ancient Scribe",2540
-"Zokor","Scholar 50+","SB+/Gouda/Brie","-","21.73%","Shadow Stalker",2540
-"Zokor","Scholar 50+","SB+/Gouda/Brie","-","12.13%","Reanimated Carver",2540
-"Zokor","Scholar 50+","SB+/Gouda/Brie","-","7.17%","Mystic Herald",2540
-"Zokor","Scholar 50+","SB+/Gouda/Brie","-","5.59%","Mystic Guardian",2540
-"Zokor","Scholar 50+","SB+/Gouda/Brie","-","0.67%","Summoning Scholar",2540
-"Zokor","Scholar 50+","SB+/Gouda/Brie","-","0.63%","Sanguinarian",2540
-"Zokor","Scholar 80+","Glowing Gruyere","-","32.12%","Ethereal Guardian",132018
-"Zokor","Scholar 80+","Glowing Gruyere","-","29.16%","Ancient Scribe",132018
-"Zokor","Scholar 80+","Glowing Gruyere","-","12.48%","Reanimated Carver",132018
-"Zokor","Scholar 80+","Glowing Gruyere","-","8.82%","Mystic Herald",132018
-"Zokor","Scholar 80+","Glowing Gruyere","-","7.66%","Mystic Scholar",132018
-"Zokor","Scholar 80+","Glowing Gruyere","-","5.83%","Mystic Guardian",132018
-"Zokor","Scholar 80+","Glowing Gruyere","-","1.91%","Soul Binder",132018
-"Zokor","Scholar 80+","Glowing Gruyere","-","1.01%","Summoning Scholar",132018
-"Zokor","Scholar 80+","Glowing Gruyere","-","1.00%","Sanguinarian",132018
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","25.95%","Ethereal Guardian",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","23.38%","Ancient Scribe",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","20.11%","Shadow Stalker",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","9.62%","Reanimated Carver",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","7.27%","Mystic Herald",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","6.37%","Mystic Scholar",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","4.84%","Mystic Guardian",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","0.93%","Soul Binder",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","0.77%","Sanguinarian",14654
-"Zokor","Scholar 80+","SB+/Gouda/Brie","-","0.75%","Summoning Scholar",14654
-"Zokor","Tech 15+","Glowing Gruyere","-","35.03%","Ash Golem",2164
-"Zokor","Tech 15+","Glowing Gruyere","-","34.10%","RR-8",2164
-"Zokor","Tech 15+","Glowing Gruyere","-","21.30%","Reanimated Carver",2164
-"Zokor","Tech 15+","Glowing Gruyere","-","9.57%","Exo-Tech",2164
+"Zokor","Fealty 80+","Glowing Gruyere","-","32.11%","Battle Cleric",131206
+"Zokor","Fealty 80+","Glowing Gruyere","-","28.99%","Sir Fleekio",131206
+"Zokor","Fealty 80+","Glowing Gruyere","-","12.62%","Reanimated Carver",131206
+"Zokor","Fealty 80+","Glowing Gruyere","-","8.76%","Mind Tearer",131206
+"Zokor","Fealty 80+","Glowing Gruyere","-","7.79%","Dark Templar",131206
+"Zokor","Fealty 80+","Glowing Gruyere","-","5.81%","Solemn Soldier",131206
+"Zokor","Fealty 80+","Glowing Gruyere","-","1.97%","Paladin Weapon Master",131206
+"Zokor","Fealty 80+","Glowing Gruyere","-","0.99%","Drudge",131206
+"Zokor","Fealty 80+","Glowing Gruyere","-","0.96%","Masked Pikeman",131206
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","26.14%","Battle Cleric",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","24.16%","Sir Fleekio",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","19.69%","Shadow Stalker",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","9.44%","Reanimated Carver",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","7.21%","Mind Tearer",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","5.94%","Dark Templar",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","4.82%","Solemn Soldier",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","0.91%","Paladin Weapon Master",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","0.89%","Drudge",13888
+"Zokor","Fealty 80+","SB+/Gouda/Brie","-","0.78%","Masked Pikeman",13888
+"Zokor","Scholar 15+","Glowing Gruyere","-","35.82%","Sanguinarian",2239
+"Zokor","Scholar 15+","Glowing Gruyere","-","34.97%","Summoning Scholar",2239
+"Zokor","Scholar 15+","Glowing Gruyere","-","20.05%","Reanimated Carver",2239
+"Zokor","Scholar 15+","Glowing Gruyere","-","9.16%","Ethereal Guardian",2239
+"Zokor","Scholar 15+","SB+/Gouda/Brie","-","27.88%","Sanguinarian",2636
+"Zokor","Scholar 15+","SB+/Gouda/Brie","-","27.54%","Summoning Scholar",2636
+"Zokor","Scholar 15+","SB+/Gouda/Brie","-","20.03%","Shadow Stalker",2636
+"Zokor","Scholar 15+","SB+/Gouda/Brie","-","17.60%","Reanimated Carver",2636
+"Zokor","Scholar 15+","SB+/Gouda/Brie","-","6.94%","Ethereal Guardian",2636
+"Zokor","Scholar 50+","Glowing Gruyere","-","34.02%","Ethereal Guardian",3957
+"Zokor","Scholar 50+","Glowing Gruyere","-","31.08%","Ancient Scribe",3957
+"Zokor","Scholar 50+","Glowing Gruyere","-","17.11%","Reanimated Carver",3957
+"Zokor","Scholar 50+","Glowing Gruyere","-","9.22%","Mystic Herald",3957
+"Zokor","Scholar 50+","Glowing Gruyere","-","6.37%","Mystic Guardian",3957
+"Zokor","Scholar 50+","Glowing Gruyere","-","1.19%","Summoning Scholar",3957
+"Zokor","Scholar 50+","Glowing Gruyere","-","1.01%","Sanguinarian",3957
+"Zokor","Scholar 50+","SB+/Gouda/Brie","-","26.24%","Ethereal Guardian",2542
+"Zokor","Scholar 50+","SB+/Gouda/Brie","-","25.81%","Ancient Scribe",2542
+"Zokor","Scholar 50+","SB+/Gouda/Brie","-","21.72%","Shadow Stalker",2542
+"Zokor","Scholar 50+","SB+/Gouda/Brie","-","12.20%","Reanimated Carver",2542
+"Zokor","Scholar 50+","SB+/Gouda/Brie","-","7.16%","Mystic Herald",2542
+"Zokor","Scholar 50+","SB+/Gouda/Brie","-","5.59%","Mystic Guardian",2542
+"Zokor","Scholar 50+","SB+/Gouda/Brie","-","0.67%","Summoning Scholar",2542
+"Zokor","Scholar 50+","SB+/Gouda/Brie","-","0.63%","Sanguinarian",2542
+"Zokor","Scholar 80+","Glowing Gruyere","-","32.13%","Ethereal Guardian",132886
+"Zokor","Scholar 80+","Glowing Gruyere","-","29.14%","Ancient Scribe",132886
+"Zokor","Scholar 80+","Glowing Gruyere","-","12.48%","Reanimated Carver",132886
+"Zokor","Scholar 80+","Glowing Gruyere","-","8.82%","Mystic Herald",132886
+"Zokor","Scholar 80+","Glowing Gruyere","-","7.66%","Mystic Scholar",132886
+"Zokor","Scholar 80+","Glowing Gruyere","-","5.84%","Mystic Guardian",132886
+"Zokor","Scholar 80+","Glowing Gruyere","-","1.92%","Soul Binder",132886
+"Zokor","Scholar 80+","Glowing Gruyere","-","1.01%","Summoning Scholar",132886
+"Zokor","Scholar 80+","Glowing Gruyere","-","1.00%","Sanguinarian",132886
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","26.02%","Ethereal Guardian",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","23.37%","Ancient Scribe",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","20.07%","Shadow Stalker",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","9.60%","Reanimated Carver",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","7.26%","Mystic Herald",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","6.34%","Mystic Scholar",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","4.86%","Mystic Guardian",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","0.94%","Soul Binder",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","0.77%","Sanguinarian",14745
+"Zokor","Scholar 80+","SB+/Gouda/Brie","-","0.77%","Summoning Scholar",14745
+"Zokor","Tech 15+","Glowing Gruyere","-","35.10%","Ash Golem",2171
+"Zokor","Tech 15+","Glowing Gruyere","-","34.09%","RR-8",2171
+"Zokor","Tech 15+","Glowing Gruyere","-","21.28%","Reanimated Carver",2171
+"Zokor","Tech 15+","Glowing Gruyere","-","9.53%","Exo-Tech",2171
 "Zokor","Tech 15+","SB+/Gouda/Brie","-","29.87%","Ash Golem",2330
 "Zokor","Tech 15+","SB+/Gouda/Brie","-","26.74%","RR-8",2330
 "Zokor","Tech 15+","SB+/Gouda/Brie","-","19.48%","Shadow Stalker",2330
 "Zokor","Tech 15+","SB+/Gouda/Brie","-","16.61%","Reanimated Carver",2330
 "Zokor","Tech 15+","SB+/Gouda/Brie","-","7.30%","Exo-Tech",2330
-"Zokor","Tech 50+","Glowing Gruyere","-","31.49%","Exo-Tech",3950
-"Zokor","Tech 50+","Glowing Gruyere","-","29.57%","Matron of Machinery",3950
-"Zokor","Tech 50+","Glowing Gruyere","-","16.28%","Reanimated Carver",3950
-"Zokor","Tech 50+","Glowing Gruyere","-","13.24%","Automated Stone Sentry",3950
-"Zokor","Tech 50+","Glowing Gruyere","-","5.49%","Tech Golem",3950
-"Zokor","Tech 50+","Glowing Gruyere","-","2.05%","RR-8",3950
-"Zokor","Tech 50+","Glowing Gruyere","-","1.87%","Ash Golem",3950
-"Zokor","Tech 50+","SB+/Gouda/Brie","-","26.14%","Exo-Tech",2617
-"Zokor","Tech 50+","SB+/Gouda/Brie","-","23.81%","Matron of Machinery",2617
-"Zokor","Tech 50+","SB+/Gouda/Brie","-","21.40%","Shadow Stalker",2617
-"Zokor","Tech 50+","SB+/Gouda/Brie","-","12.00%","Reanimated Carver",2617
-"Zokor","Tech 50+","SB+/Gouda/Brie","-","9.67%","Automated Stone Sentry",2617
-"Zokor","Tech 50+","SB+/Gouda/Brie","-","3.71%","Tech Golem",2617
-"Zokor","Tech 50+","SB+/Gouda/Brie","-","1.83%","Ash Golem",2617
-"Zokor","Tech 50+","SB+/Gouda/Brie","-","1.45%","RR-8",2617
-"Zokor","Tech 80+","Glowing Gruyere","-","32.34%","Exo-Tech",131685
-"Zokor","Tech 80+","Glowing Gruyere","-","29.00%","Matron of Machinery",131685
-"Zokor","Tech 80+","Glowing Gruyere","-","12.61%","Reanimated Carver",131685
-"Zokor","Tech 80+","Glowing Gruyere","-","8.61%","Automated Stone Sentry",131685
-"Zokor","Tech 80+","Glowing Gruyere","-","7.80%","Fungal Technomorph",131685
-"Zokor","Tech 80+","Glowing Gruyere","-","5.81%","Tech Golem",131685
-"Zokor","Tech 80+","Glowing Gruyere","-","1.89%","Manaforge Smith",131685
-"Zokor","Tech 80+","Glowing Gruyere","-","0.97%","Ash Golem",131685
-"Zokor","Tech 80+","Glowing Gruyere","-","0.96%","RR-8",131685
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","25.97%","Exo-Tech",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","23.77%","Matron of Machinery",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","20.05%","Shadow Stalker",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","9.24%","Reanimated Carver",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","7.06%","Automated Stone Sentry",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","6.52%","Fungal Technomorph",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","4.74%","Tech Golem",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","1.09%","Manaforge Smith",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","0.79%","Ash Golem",14608
-"Zokor","Tech 80+","SB+/Gouda/Brie","-","0.77%","RR-8",14608
+"Zokor","Tech 50+","Glowing Gruyere","-","31.54%","Exo-Tech",3963
+"Zokor","Tech 50+","Glowing Gruyere","-","29.57%","Matron of Machinery",3963
+"Zokor","Tech 50+","Glowing Gruyere","-","16.23%","Reanimated Carver",3963
+"Zokor","Tech 50+","Glowing Gruyere","-","13.25%","Automated Stone Sentry",3963
+"Zokor","Tech 50+","Glowing Gruyere","-","5.48%","Tech Golem",3963
+"Zokor","Tech 50+","Glowing Gruyere","-","2.04%","RR-8",3963
+"Zokor","Tech 50+","Glowing Gruyere","-","1.89%","Ash Golem",3963
+"Zokor","Tech 50+","SB+/Gouda/Brie","-","26.17%","Exo-Tech",2633
+"Zokor","Tech 50+","SB+/Gouda/Brie","-","23.89%","Matron of Machinery",2633
+"Zokor","Tech 50+","SB+/Gouda/Brie","-","21.34%","Shadow Stalker",2633
+"Zokor","Tech 50+","SB+/Gouda/Brie","-","11.96%","Reanimated Carver",2633
+"Zokor","Tech 50+","SB+/Gouda/Brie","-","9.61%","Automated Stone Sentry",2633
+"Zokor","Tech 50+","SB+/Gouda/Brie","-","3.72%","Tech Golem",2633
+"Zokor","Tech 50+","SB+/Gouda/Brie","-","1.82%","Ash Golem",2633
+"Zokor","Tech 50+","SB+/Gouda/Brie","-","1.48%","RR-8",2633
+"Zokor","Tech 80+","Glowing Gruyere","-","32.34%","Exo-Tech",132627
+"Zokor","Tech 80+","Glowing Gruyere","-","29.00%","Matron of Machinery",132627
+"Zokor","Tech 80+","Glowing Gruyere","-","12.61%","Reanimated Carver",132627
+"Zokor","Tech 80+","Glowing Gruyere","-","8.60%","Automated Stone Sentry",132627
+"Zokor","Tech 80+","Glowing Gruyere","-","7.80%","Fungal Technomorph",132627
+"Zokor","Tech 80+","Glowing Gruyere","-","5.81%","Tech Golem",132627
+"Zokor","Tech 80+","Glowing Gruyere","-","1.90%","Manaforge Smith",132627
+"Zokor","Tech 80+","Glowing Gruyere","-","0.97%","Ash Golem",132627
+"Zokor","Tech 80+","Glowing Gruyere","-","0.96%","RR-8",132627
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","25.99%","Exo-Tech",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","23.74%","Matron of Machinery",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","20.06%","Shadow Stalker",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","9.23%","Reanimated Carver",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","7.05%","Automated Stone Sentry",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","6.53%","Fungal Technomorph",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","4.75%","Tech Golem",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","1.08%","Manaforge Smith",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","0.80%","Ash Golem",14669
+"Zokor","Tech 80+","SB+/Gouda/Brie","-","0.76%","RR-8",14669
 "Zokor","Farming 0+","Glowing Gruyere","-","34.28%","Mush Monster",2771
 "Zokor","Farming 0+","Glowing Gruyere","-","31.32%","Nightshade Nanny",2771
 "Zokor","Farming 0+","Glowing Gruyere","-","19.45%","Reanimated Carver",2771
@@ -137,45 +137,45 @@
 "Zokor","Farming 0+","SB+/Gouda/Brie","-","18.99%","Shadow Stalker",1796
 "Zokor","Farming 0+","SB+/Gouda/Brie","-","16.15%","Mush Monster",1796
 "Zokor","Farming 0+","SB+/Gouda/Brie","-","15.48%","Reanimated Carver",1796
-"Zokor","Farming 50+","Glowing Gruyere","-","38.08%","Mush Monster",48903
-"Zokor","Farming 50+","Glowing Gruyere","-","29.51%","Nightshade Fungalmancer",48903
-"Zokor","Farming 50+","Glowing Gruyere","-","15.82%","Nightshade Nanny",48903
-"Zokor","Farming 50+","Glowing Gruyere","-","15.57%","Reanimated Carver",48903
-"Zokor","Farming 50+","Glowing Gruyere","-","1.01%","Mushroom Harvester",48903
-"Zokor","Farming 50+","SB+/Gouda/Brie","-","31.37%","Mush Monster",7204
-"Zokor","Farming 50+","SB+/Gouda/Brie","-","20.70%","Shadow Stalker",7204
-"Zokor","Farming 50+","SB+/Gouda/Brie","-","17.62%","Nightshade Nanny",7204
-"Zokor","Farming 50+","SB+/Gouda/Brie","-","16.34%","Nightshade Fungalmancer",7204
-"Zokor","Farming 50+","SB+/Gouda/Brie","-","11.85%","Reanimated Carver",7204
-"Zokor","Farming 50+","SB+/Gouda/Brie","-","2.12%","Mushroom Harvester",7204
-"Zokor","Treasure 15+","Glowing Gruyere","-","33.52%","Mimic",9310
-"Zokor","Treasure 15+","Glowing Gruyere","-","25.50%","Hired Eidolon",9310
-"Zokor","Treasure 15+","Glowing Gruyere","-","21.00%","Reanimated Carver",9310
-"Zokor","Treasure 15+","Glowing Gruyere","-","19.98%","Matron of Wealth",9310
-"Zokor","Treasure 15+","SB+/Gouda/Brie","-","25.95%","Mimic",1283
-"Zokor","Treasure 15+","SB+/Gouda/Brie","-","22.76%","Shadow Stalker",1283
-"Zokor","Treasure 15+","SB+/Gouda/Brie","-","18.55%","Hired Eidolon",1283
-"Zokor","Treasure 15+","SB+/Gouda/Brie","-","16.37%","Reanimated Carver",1283
-"Zokor","Treasure 15+","SB+/Gouda/Brie","-","16.37%","Matron of Wealth",1283
-"Zokor","Treasure 50+","Glowing Gruyere","-","49.62%","Molten Midas",64325
-"Zokor","Treasure 50+","Glowing Gruyere","-","15.97%","Reanimated Carver",64325
-"Zokor","Treasure 50+","Glowing Gruyere","-","12.90%","Hired Eidolon",64325
-"Zokor","Treasure 50+","Glowing Gruyere","-","9.53%","Treasure Brawler",64325
-"Zokor","Treasure 50+","Glowing Gruyere","-","6.96%","Matron of Wealth",64325
-"Zokor","Treasure 50+","Glowing Gruyere","-","5.02%","Mimic",64325
-"Zokor","Treasure 50+","SB+/Gouda/Brie","-","40.75%","Molten Midas",2881
-"Zokor","Treasure 50+","SB+/Gouda/Brie","-","19.30%","Shadow Stalker",2881
-"Zokor","Treasure 50+","SB+/Gouda/Brie","-","11.66%","Reanimated Carver",2881
-"Zokor","Treasure 50+","SB+/Gouda/Brie","-","10.41%","Hired Eidolon",2881
-"Zokor","Treasure 50+","SB+/Gouda/Brie","-","8.68%","Treasure Brawler",2881
-"Zokor","Treasure 50+","SB+/Gouda/Brie","-","5.21%","Matron of Wealth",2881
-"Zokor","Treasure 50+","SB+/Gouda/Brie","-","3.99%","Mimic",2881
-"Zokor","Lair - Each 30+","Glowing Gruyere","-","55.71%","Decrepit Tentacle Terror",28953
-"Zokor","Lair - Each 30+","Glowing Gruyere","-","23.26%","Reanimated Carver",28953
-"Zokor","Lair - Each 30+","Glowing Gruyere","-","15.42%","Retired Minotaur",28953
-"Zokor","Lair - Each 30+","Glowing Gruyere","-","5.61%","Corridor Bruiser",28953
-"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","43.79%","Decrepit Tentacle Terror",6541
-"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","22.18%","Shadow Stalker",6541
-"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","16.50%","Reanimated Carver",6541
-"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","13.24%","Retired Minotaur",6541
-"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","4.30%","Corridor Bruiser",6541
+"Zokor","Farming 50+","Glowing Gruyere","-","38.08%","Mush Monster",49009
+"Zokor","Farming 50+","Glowing Gruyere","-","29.52%","Nightshade Fungalmancer",49009
+"Zokor","Farming 50+","Glowing Gruyere","-","15.82%","Nightshade Nanny",49009
+"Zokor","Farming 50+","Glowing Gruyere","-","15.56%","Reanimated Carver",49009
+"Zokor","Farming 50+","Glowing Gruyere","-","1.02%","Mushroom Harvester",49009
+"Zokor","Farming 50+","SB+/Gouda/Brie","-","31.36%","Mush Monster",7235
+"Zokor","Farming 50+","SB+/Gouda/Brie","-","20.72%","Shadow Stalker",7235
+"Zokor","Farming 50+","SB+/Gouda/Brie","-","17.58%","Nightshade Nanny",7235
+"Zokor","Farming 50+","SB+/Gouda/Brie","-","16.38%","Nightshade Fungalmancer",7235
+"Zokor","Farming 50+","SB+/Gouda/Brie","-","11.83%","Reanimated Carver",7235
+"Zokor","Farming 50+","SB+/Gouda/Brie","-","2.13%","Mushroom Harvester",7235
+"Zokor","Treasure 15+","Glowing Gruyere","-","33.49%","Mimic",9371
+"Zokor","Treasure 15+","Glowing Gruyere","-","25.47%","Hired Eidolon",9371
+"Zokor","Treasure 15+","Glowing Gruyere","-","21.08%","Reanimated Carver",9371
+"Zokor","Treasure 15+","Glowing Gruyere","-","19.97%","Matron of Wealth",9371
+"Zokor","Treasure 15+","SB+/Gouda/Brie","-","25.86%","Mimic",1307
+"Zokor","Treasure 15+","SB+/Gouda/Brie","-","22.72%","Shadow Stalker",1307
+"Zokor","Treasure 15+","SB+/Gouda/Brie","-","18.67%","Hired Eidolon",1307
+"Zokor","Treasure 15+","SB+/Gouda/Brie","-","16.45%","Matron of Wealth",1307
+"Zokor","Treasure 15+","SB+/Gouda/Brie","-","16.30%","Reanimated Carver",1307
+"Zokor","Treasure 50+","Glowing Gruyere","-","49.65%","Molten Midas",64606
+"Zokor","Treasure 50+","Glowing Gruyere","-","15.96%","Reanimated Carver",64606
+"Zokor","Treasure 50+","Glowing Gruyere","-","12.90%","Hired Eidolon",64606
+"Zokor","Treasure 50+","Glowing Gruyere","-","9.53%","Treasure Brawler",64606
+"Zokor","Treasure 50+","Glowing Gruyere","-","6.95%","Matron of Wealth",64606
+"Zokor","Treasure 50+","Glowing Gruyere","-","5.01%","Mimic",64606
+"Zokor","Treasure 50+","SB+/Gouda/Brie","-","40.72%","Molten Midas",2883
+"Zokor","Treasure 50+","SB+/Gouda/Brie","-","19.32%","Shadow Stalker",2883
+"Zokor","Treasure 50+","SB+/Gouda/Brie","-","11.65%","Reanimated Carver",2883
+"Zokor","Treasure 50+","SB+/Gouda/Brie","-","10.44%","Hired Eidolon",2883
+"Zokor","Treasure 50+","SB+/Gouda/Brie","-","8.67%","Treasure Brawler",2883
+"Zokor","Treasure 50+","SB+/Gouda/Brie","-","5.20%","Matron of Wealth",2883
+"Zokor","Treasure 50+","SB+/Gouda/Brie","-","3.99%","Mimic",2883
+"Zokor","Lair - Each 30+","Glowing Gruyere","-","55.77%","Decrepit Tentacle Terror",29140
+"Zokor","Lair - Each 30+","Glowing Gruyere","-","23.25%","Reanimated Carver",29140
+"Zokor","Lair - Each 30+","Glowing Gruyere","-","15.36%","Retired Minotaur",29140
+"Zokor","Lair - Each 30+","Glowing Gruyere","-","5.63%","Corridor Bruiser",29140
+"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","43.79%","Decrepit Tentacle Terror",6547
+"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","22.18%","Shadow Stalker",6547
+"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","16.50%","Reanimated Carver",6547
+"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","13.24%","Retired Minotaur",6547
+"Zokor","Lair - Each 30+","SB+/Gouda/Brie","-","4.29%","Corridor Bruiser",6547
