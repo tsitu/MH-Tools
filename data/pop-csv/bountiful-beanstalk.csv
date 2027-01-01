@@ -1,47 +1,47 @@
 "Location","Phase","Cheese","Charm","Attraction Rate","Mouse","Sample Size"
-"Bountiful Beanstalk","Beanstalk","Gouda","-","50.57%","Budrich Thornborn",219345
-"Bountiful Beanstalk","Beanstalk","Gouda","-","49.43%","Leafton Beanwell",219345
-"Bountiful Beanstalk","Beanstalk","SB+","-","48.25%","Budrich Thornborn",46850
-"Bountiful Beanstalk","Beanstalk","SB+","-","46.88%","Leafton Beanwell",46850
-"Bountiful Beanstalk","Beanstalk","SB+","-","4.88%","Herbaceous Bravestalk",46850
-"Bountiful Beanstalk","Beanstalk Boss","Gouda","-","100.00%","Vinneus Stalkhome",16094
+"Bountiful Beanstalk","Beanstalk","Gouda","-","50.57%","Budrich Thornborn",219673
+"Bountiful Beanstalk","Beanstalk","Gouda","-","49.43%","Leafton Beanwell",219673
+"Bountiful Beanstalk","Beanstalk","SB+","-","48.24%","Budrich Thornborn",46875
+"Bountiful Beanstalk","Beanstalk","SB+","-","46.88%","Leafton Beanwell",46875
+"Bountiful Beanstalk","Beanstalk","SB+","-","4.87%","Herbaceous Bravestalk",46875
+"Bountiful Beanstalk","Beanstalk Boss","Gouda","-","100.00%","Vinneus Stalkhome",16112
 "Bountiful Beanstalk","Beanstalk Boss","SB+","-","100.00%","Vinneus Stalkhome",3363
-"Bountiful Beanstalk","Dungeon","Gouda","-","39.45%","Smug Smuggler",94513
-"Bountiful Beanstalk","Dungeon","Gouda","-","34.80%","Diminutive Detainee",94513
-"Bountiful Beanstalk","Dungeon","Gouda","-","25.75%","Peaceful Prisoner",94513
-"Bountiful Beanstalk","Dungeon","SB+","-","39.72%","Smug Smuggler",12061
-"Bountiful Beanstalk","Dungeon","SB+","-","35.09%","Diminutive Detainee",12061
-"Bountiful Beanstalk","Dungeon","SB+","-","25.19%","Peaceful Prisoner",12061
-"Bountiful Beanstalk","Dungeon","Beanster","-","44.44%","Jovial Jailor",106187
-"Bountiful Beanstalk","Dungeon","Beanster","-","30.77%","Cell Sweeper",106187
-"Bountiful Beanstalk","Dungeon","Beanster","-","24.78%","Lethargic Guard",106187
-"Bountiful Beanstalk","Dungeon","Lavish Beanster","-","50.72%","Gate Keeper",46240
-"Bountiful Beanstalk","Dungeon","Lavish Beanster","-","49.28%","Key Master",46240
-"Bountiful Beanstalk","Dungeon","Royal Beanster","-","100.00%","Wrathful Warden",18878
-"Bountiful Beanstalk","Ballroom","Gouda","-","39.55%","Baroque Dancer",191774
-"Bountiful Beanstalk","Ballroom","Gouda","-","34.61%","Sassy Salsa Dancer",191774
-"Bountiful Beanstalk","Ballroom","Gouda","-","25.84%","Whimsical Waltzer",191774
-"Bountiful Beanstalk","Ballroom","SB+","-","39.26%","Baroque Dancer",19945
-"Bountiful Beanstalk","Ballroom","SB+","-","34.00%","Sassy Salsa Dancer",19945
-"Bountiful Beanstalk","Ballroom","SB+","-","26.73%","Whimsical Waltzer",19945
-"Bountiful Beanstalk","Ballroom","Beanster","-","39.62%","Peevish Piccoloist",134417
-"Bountiful Beanstalk","Ballroom","Beanster","-","30.76%","Obstinate Oboist",134417
-"Bountiful Beanstalk","Ballroom","Beanster","-","29.62%","Sultry Saxophonist",134417
-"Bountiful Beanstalk","Ballroom","Lavish Beanster","-","50.61%","Violent Violinist",109981
-"Bountiful Beanstalk","Ballroom","Lavish Beanster","-","49.39%","Chafed Cellist",109981
-"Bountiful Beanstalk","Ballroom","Royal Beanster","-","100.00%","Treacherous Tubaist",63434
-"Bountiful Beanstalk","Great Hall","Gouda","-","39.74%","Scheming Squire",35731
-"Bountiful Beanstalk","Great Hall","Gouda","-","34.62%","Plotting Page",35731
-"Bountiful Beanstalk","Great Hall","Gouda","-","25.64%","Clumsy Cupbearer",35731
+"Bountiful Beanstalk","Dungeon","Gouda","-","39.46%","Smug Smuggler",94672
+"Bountiful Beanstalk","Dungeon","Gouda","-","34.79%","Diminutive Detainee",94672
+"Bountiful Beanstalk","Dungeon","Gouda","-","25.75%","Peaceful Prisoner",94672
+"Bountiful Beanstalk","Dungeon","SB+","-","39.70%","Smug Smuggler",12080
+"Bountiful Beanstalk","Dungeon","SB+","-","35.09%","Diminutive Detainee",12080
+"Bountiful Beanstalk","Dungeon","SB+","-","25.21%","Peaceful Prisoner",12080
+"Bountiful Beanstalk","Dungeon","Beanster","-","44.44%","Jovial Jailor",106326
+"Bountiful Beanstalk","Dungeon","Beanster","-","30.77%","Cell Sweeper",106326
+"Bountiful Beanstalk","Dungeon","Beanster","-","24.79%","Lethargic Guard",106326
+"Bountiful Beanstalk","Dungeon","Lavish Beanster","-","50.72%","Gate Keeper",46273
+"Bountiful Beanstalk","Dungeon","Lavish Beanster","-","49.28%","Key Master",46273
+"Bountiful Beanstalk","Dungeon","Royal Beanster","-","100.00%","Wrathful Warden",18895
+"Bountiful Beanstalk","Ballroom","Gouda","-","39.55%","Baroque Dancer",192116
+"Bountiful Beanstalk","Ballroom","Gouda","-","34.61%","Sassy Salsa Dancer",192116
+"Bountiful Beanstalk","Ballroom","Gouda","-","25.84%","Whimsical Waltzer",192116
+"Bountiful Beanstalk","Ballroom","SB+","-","39.26%","Baroque Dancer",19962
+"Bountiful Beanstalk","Ballroom","SB+","-","33.99%","Sassy Salsa Dancer",19962
+"Bountiful Beanstalk","Ballroom","SB+","-","26.74%","Whimsical Waltzer",19962
+"Bountiful Beanstalk","Ballroom","Beanster","-","39.62%","Peevish Piccoloist",134498
+"Bountiful Beanstalk","Ballroom","Beanster","-","30.76%","Obstinate Oboist",134498
+"Bountiful Beanstalk","Ballroom","Beanster","-","29.62%","Sultry Saxophonist",134498
+"Bountiful Beanstalk","Ballroom","Lavish Beanster","-","50.61%","Violent Violinist",110050
+"Bountiful Beanstalk","Ballroom","Lavish Beanster","-","49.39%","Chafed Cellist",110050
+"Bountiful Beanstalk","Ballroom","Royal Beanster","-","100.00%","Treacherous Tubaist",63454
+"Bountiful Beanstalk","Great Hall","Gouda","-","39.74%","Scheming Squire",35749
+"Bountiful Beanstalk","Great Hall","Gouda","-","34.62%","Plotting Page",35749
+"Bountiful Beanstalk","Great Hall","Gouda","-","25.65%","Clumsy Cupbearer",35749
 "Bountiful Beanstalk","Great Hall","SB+","-","39.49%","Scheming Squire",6962
 "Bountiful Beanstalk","Great Hall","SB+","-","34.79%","Plotting Page",6962
 "Bountiful Beanstalk","Great Hall","SB+","-","25.73%","Clumsy Cupbearer",6962
-"Bountiful Beanstalk","Great Hall","Beanster","-","39.43%","Baroness Von Bean",25925
-"Bountiful Beanstalk","Great Hall","Beanster","-","35.06%","Cagey Countess",25925
-"Bountiful Beanstalk","Great Hall","Beanster","-","25.51%","Vindictive Viscount",25925
-"Bountiful Beanstalk","Great Hall","Lavish Beanster","-","51.00%","Dastardly Duchess",15865
-"Bountiful Beanstalk","Great Hall","Lavish Beanster","-","49.00%","Malicious Marquis",15865
-"Bountiful Beanstalk","Great Hall","Royal Beanster","-","100.00%","Pernicious Prince",138939
+"Bountiful Beanstalk","Great Hall","Beanster","-","39.43%","Baroness Von Bean",25967
+"Bountiful Beanstalk","Great Hall","Beanster","-","35.06%","Cagey Countess",25967
+"Bountiful Beanstalk","Great Hall","Beanster","-","25.51%","Vindictive Viscount",25967
+"Bountiful Beanstalk","Great Hall","Lavish Beanster","-","50.98%","Dastardly Duchess",15903
+"Bountiful Beanstalk","Great Hall","Lavish Beanster","-","49.02%","Malicious Marquis",15903
+"Bountiful Beanstalk","Great Hall","Royal Beanster","-","100.00%","Pernicious Prince",139124
 "Bountiful Beanstalk","Castle Giants","SB+","-","33.33%","Dungeon Master",3
 "Bountiful Beanstalk","Castle Giants","SB+","-","33.33%","Malevolent Maestro",3
 "Bountiful Beanstalk","Castle Giants","SB+","-","33.33%","Mythical Giant King",3
