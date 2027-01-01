@@ -1,12 +1,12 @@
 "Location","Phase","Cheese","Charm","Attraction Rate","Mouse","Sample Size"
-"Forbidden Grove","Open","Radioactive Blue","-","26.68%","Mutated Grey",9927
-"Forbidden Grove","Open","Radioactive Blue","-","26.34%","Mutated White",9927
-"Forbidden Grove","Open","Radioactive Blue","-","18.42%","Ghost",9927
-"Forbidden Grove","Open","Radioactive Blue","-","13.28%","Mutated Brown",9927
-"Forbidden Grove","Open","Radioactive Blue","-","9.39%","Zombie",9927
-"Forbidden Grove","Open","Radioactive Blue","-","3.80%","Ravenous Zombie",9927
-"Forbidden Grove","Open","Radioactive Blue","-","1.99%","Lycan",9927
-"Forbidden Grove","Open","Radioactive Blue","-","0.09%","Black Widow",9927
+"Forbidden Grove","Open","Radioactive Blue","-","26.68%","Mutated Grey",9928
+"Forbidden Grove","Open","Radioactive Blue","-","26.34%","Mutated White",9928
+"Forbidden Grove","Open","Radioactive Blue","-","18.42%","Ghost",9928
+"Forbidden Grove","Open","Radioactive Blue","-","13.29%","Mutated Brown",9928
+"Forbidden Grove","Open","Radioactive Blue","-","9.39%","Zombie",9928
+"Forbidden Grove","Open","Radioactive Blue","-","3.80%","Ravenous Zombie",9928
+"Forbidden Grove","Open","Radioactive Blue","-","1.99%","Lycan",9928
+"Forbidden Grove","Open","Radioactive Blue","-","0.09%","Black Widow",9928
 "Forbidden Grove","Open","Rancid Radioactive Blue","-","26.26%","Mutated Grey",4216
 "Forbidden Grove","Open","Rancid Radioactive Blue","-","26.04%","Mutated White",4216
 "Forbidden Grove","Open","Rancid Radioactive Blue","-","17.96%","Ghost",4216
@@ -15,32 +15,32 @@
 "Forbidden Grove","Open","Rancid Radioactive Blue","-","4.77%","Ravenous Zombie",4216
 "Forbidden Grove","Open","Rancid Radioactive Blue","-","1.87%","Lycan",4216
 "Forbidden Grove","Open","Rancid Radioactive Blue","-","0.38%","Black Widow",4216
-"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","25.75%","Mutated White",2140
-"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","24.72%","Mutated Grey",2140
-"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","15.19%","Ghost",2140
-"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","13.74%","Mutated Brown",2140
-"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","11.17%","Zombie",2140
-"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","5.37%","Ravenous Zombie",2140
-"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","2.43%","Black Widow",2140
-"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","1.64%","Lycan",2140
+"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","25.64%","Mutated White",2153
+"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","24.71%","Mutated Grey",2153
+"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","15.19%","Ghost",2153
+"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","13.79%","Mutated Brown",2153
+"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","11.15%","Zombie",2153
+"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","5.43%","Ravenous Zombie",2153
+"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","2.46%","Black Widow",2153
+"Forbidden Grove","Open","Magical Rancid Radioactive Blue","-","1.63%","Lycan",2153
 "Forbidden Grove","Open","Crescent/Moon","-","50.10%","Lycan",4419
 "Forbidden Grove","Open","Crescent/Moon","-","19.14%","Scavenger",4419
 "Forbidden Grove","Open","Crescent/Moon","-","13.01%","Ghost",4419
 "Forbidden Grove","Open","Crescent/Moon","-","12.76%","Sorcerer",4419
 "Forbidden Grove","Open","Crescent/Moon","-","4.98%","Vampire",4419
-"Forbidden Grove","Open","Ancient","-","18.51%","Gargoyle",40270
-"Forbidden Grove","Open","Ancient","-","15.44%","Spider",40270
-"Forbidden Grove","Open","Ancient","-","13.16%","Ghost",40270
-"Forbidden Grove","Open","Ancient","-","10.25%","Scavenger",40270
-"Forbidden Grove","Open","Ancient","-","7.87%","Vampire",40270
-"Forbidden Grove","Open","Ancient","-","6.55%","Bat",40270
-"Forbidden Grove","Open","Ancient","-","6.33%","Zombie",40270
-"Forbidden Grove","Open","Ancient","-","5.30%","Spectre",40270
-"Forbidden Grove","Open","Ancient","-","5.21%","Golem",40270
-"Forbidden Grove","Open","Ancient","-","2.55%","Ravenous Zombie",40270
-"Forbidden Grove","Open","Ancient","-","2.52%","Gate Guardian",40270
-"Forbidden Grove","Open","Ancient","-","2.51%","Gorgon",40270
-"Forbidden Grove","Open","Ancient","-","2.51%","Reaper",40270
-"Forbidden Grove","Open","Ancient","-","1.29%","Sorcerer",40270
+"Forbidden Grove","Open","Ancient","-","18.51%","Gargoyle",40807
+"Forbidden Grove","Open","Ancient","-","15.44%","Spider",40807
+"Forbidden Grove","Open","Ancient","-","13.19%","Ghost",40807
+"Forbidden Grove","Open","Ancient","-","10.25%","Scavenger",40807
+"Forbidden Grove","Open","Ancient","-","7.86%","Vampire",40807
+"Forbidden Grove","Open","Ancient","-","6.53%","Bat",40807
+"Forbidden Grove","Open","Ancient","-","6.32%","Zombie",40807
+"Forbidden Grove","Open","Ancient","-","5.30%","Spectre",40807
+"Forbidden Grove","Open","Ancient","-","5.21%","Golem",40807
+"Forbidden Grove","Open","Ancient","-","2.55%","Ravenous Zombie",40807
+"Forbidden Grove","Open","Ancient","-","2.52%","Gate Guardian",40807
+"Forbidden Grove","Open","Ancient","-","2.52%","Reaper",40807
+"Forbidden Grove","Open","Ancient","-","2.50%","Gorgon",40807
+"Forbidden Grove","Open","Ancient","-","1.29%","Sorcerer",40807
 "Forbidden Grove","Open","Ancient/Moon/Crescent/Radioactive Blue/Rancid Radioactive Blue/Magical Rancid Radioactive Blue","Realm Ripper","100.00%","Realm Ripper",1
 "Forbidden Grove","Closed","Ancient/Moon/Crescent/Radioactive Blue/Rancid Radioactive Blue/Magical Rancid Radioactive Blue","-","100.00%","Realm Ripper",1
